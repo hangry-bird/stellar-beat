@@ -1,10 +1,15 @@
 <script lang="ts">
 	//   import { onMount } from "svelte";
+	import { goto } from '$app/navigation';
 
 	function startGame() {
-		console.log('Start Game!');
+		goto('/songs'); // 이동할 경로
 	}
 </script>
+
+<svelte:head>
+	<title>Stellar Beat</title>
+</svelte:head>
 
 <div class="container">
 	<h1>Stellar Beat</h1>
